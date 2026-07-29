@@ -37,7 +37,7 @@ function AboutMe() {
 	const { openDialog } = useDialogStore();
 	return (
 		<div className="max-w-350 mx-auto pt-0 pb-20 flex flex-col gap-24 max-sm:pt-0 max-md:px-5 max-2xl:px-10 max-lg:gap-16 overflow-x-hidden">
-			<div className="absolute -top-6 left-0 w-screen h-screen bg-radial from-emerald-600/30 dark:brightness-25 blur-3xl via-light dark:via-dark to-white/0"></div>
+			<div className="absolute -top-6 left-0 w-screen h-screen bg-radial from-indigo-300/40 dark:from-indigo-300 dark:brightness-25 blur-3xl via-light to-white/0 dark:via-dark"></div>
 			<div className="h-[80vh] flex flex-col justify-center gap-30 z-10">
 				<div className="flex flex-col items-center *:text-center">
 					<div className="flex">
@@ -67,7 +67,7 @@ function AboutMe() {
 						<h1 className="font-moz">Wanna know more</h1>
 						<h1 className="h-24">
 							about{" "}
-							<span className="font-cycle bg-clip-text text-transparent bg-linear-to-r from-dark dark:from-white to-emerald-400 dark:to-slate-400">
+							<span className="font-cycle bg-clip-text text-transparent bg-linear-to-r from-dark dark:from-white to-indigo-400 dark:to-slate-400">
 								me?
 							</span>
 						</h1>
@@ -109,18 +109,18 @@ function AboutMe() {
 							Review my CV or download to check later.
 						</p>
 					</div>
-					<div className="flex items-center justify-end gap-1 text-white dark:text-dark">
+					<div className="flex items-center justify-end gap-0.5 text-white">
 						<Link
 							to={resumeUrl}
 							target="_blank"
-							className="bg-blue-600 rounded-l-xl px-5 py-2 text-xl font-medium cursor-pointer"
+							className="bg-blue-600 rounded-l-xl px-5 py-2 text-xl font-medium cursor-pointer transition-all hover:bg-blue-600/70"
 						>
 							Review
 						</Link>
 						<Link
 							to={resumeDownloadUrl}
 							target="_blank"
-							className="bg-blue-600 rounded-r-xl px-5 py-2 text-xl font-medium cursor-pointer"
+							className="bg-blue-600 rounded-r-xl px-5 py-2 text-xl font-medium cursor-pointer transition-all hover:bg-blue-600/70"
 						>
 							Download
 						</Link>
@@ -300,7 +300,7 @@ function AboutMe() {
 									<img
 										src={DyplomaRshu5}
 										alt="dyplomaRshu5"
-										className="w-auto h-screen object-contain"
+										className="w-auto h-screen object-contain -rotate-90 max-xlf:rotate-0"
 									/>,
 								)
 							}
