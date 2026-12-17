@@ -1,7 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { MoveDown } from "lucide-react";
-import WorkCard from "@/components/reusable/work-card";
-import { works } from "@/data/works";
+import WorkCard from "@/components/reusable/work-card"
+import { EmphasizedTitle, Motto, TitlePosition } from '@/data/seo'
+import { works } from "@/data/works"
+import { createFileRoute } from "@tanstack/react-router"
+import { MoveDown } from "lucide-react"
 export const Route = createFileRoute("/_shared/")({ component: Home });
 
 function Home() {
@@ -11,18 +12,18 @@ function Home() {
 			<div className="h-[90vh] flex flex-col justify-center gap-30 z-10 max-sm:h-[50vh] max-2xl:h-[80vh]">
 				<div className="flex flex-col">
 					<div className="text-8xl font-semibold max-sm:text-5xl max-xl:text-center max-xl:text-6xl">
-						<h1 className="font-moz">I design idea</h1>
+						<h1 className="font-moz">{Motto.part1}</h1>
 						<h1 className="h-24">
-							product &{" "}
+							{Motto.part2}{" "}
 							<span className="font-cycle bg-clip-text text-transparent bg-linear-to-r from-dark to-cyan-600 dark:from-light dark:to-slate-400">
-								result
+								{Motto.part3}
 							</span>
 							.
 						</h1>
 					</div>
 					<div className="text-4xl flex flex-col items-end mt-14 gap-2 max-sm:text-2xl max-xl:text-end max-xl:text-3xl">
-						<p>Middle Software Engineer at Avasure. Remote working.</p>
-						<p className="text-dark-200">Formerly as Freelance Web Developer</p>
+						<p>{TitlePosition}</p>
+						<p className="text-dark-200">{EmphasizedTitle}</p>
 					</div>
 				</div>
 				<div className="flex justify-center w-full translate-y-20 max-sm:hidden">

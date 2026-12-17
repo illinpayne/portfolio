@@ -1,28 +1,29 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import Dyploma1 from "@/assets/dyplomas/d1.webp";
-import Dyploma2 from "@/assets/dyplomas/d2.webp";
-import Dyploma3 from "@/assets/dyplomas/d3.webp";
-import Dyploma4 from "@/assets/dyplomas/d4.webp";
-import Dyploma5 from "@/assets/dyplomas/d5.webp";
-import Dyploma6 from "@/assets/dyplomas/d6.webp";
-import DyplomaRshu1 from "@/assets/dyplomas/rshu1.webp";
-import DyplomaRshu2 from "@/assets/dyplomas/rshu2.webp";
-import DyplomaRshu3 from "@/assets/dyplomas/rshu3.webp";
-import DyplomaRshu4 from "@/assets/dyplomas/rshu4.webp";
-import DyplomaRshu5 from "@/assets/dyplomas/rshu5.webp";
-import Me1 from "@/assets/me/me1.webp";
-import Me2 from "@/assets/me/me2.webp";
-import Me3 from "@/assets/me/me3.webp";
-import { Card } from "@/components/reusable/card";
-import ZoomDialog from "@/components/reusable/dialog/dialog";
-import ExperienceCard from "@/components/reusable/experience-card";
-import SectionHeader from "@/components/reusable/section-header";
-import { SkillBlock } from "@/components/reusable/skill-block";
-import { resumeDownloadUrl, resumeUrl } from "@/data/contacts";
-import { experiences } from "@/data/experience";
-import { skillsData } from "@/data/stack";
-import { studies } from "@/data/study";
-import { useDialogStore } from "@/hooks/use-dialog.hook";
+import Dyploma1 from "@/assets/dyplomas/d1.webp"
+import Dyploma2 from "@/assets/dyplomas/d2.webp"
+import Dyploma3 from "@/assets/dyplomas/d3.webp"
+import Dyploma4 from "@/assets/dyplomas/d4.webp"
+import Dyploma5 from "@/assets/dyplomas/d5.webp"
+import Dyploma6 from "@/assets/dyplomas/d6.webp"
+import DyplomaRshu1 from "@/assets/dyplomas/rshu1.webp"
+import DyplomaRshu2 from "@/assets/dyplomas/rshu2.webp"
+import DyplomaRshu3 from "@/assets/dyplomas/rshu3.webp"
+import DyplomaRshu4 from "@/assets/dyplomas/rshu4.webp"
+import DyplomaRshu5 from "@/assets/dyplomas/rshu5.webp"
+import Me1 from "@/assets/me/me1.webp"
+import Me2 from "@/assets/me/me2.webp"
+import Me3 from "@/assets/me/me3.webp"
+import { Card } from "@/components/reusable/card"
+import ZoomDialog from "@/components/reusable/dialog/dialog"
+import ExperienceCard from "@/components/reusable/experience-card"
+import SectionHeader from "@/components/reusable/section-header"
+import { SkillBlock } from "@/components/reusable/skill-block"
+import { resumeDownloadUrl, resumeUrl } from "@/data/contacts"
+import { experiences } from "@/data/experience"
+import { AboutMeMotto } from '@/data/seo'
+import { skillsData } from "@/data/stack"
+import { studies } from "@/data/study"
+import { useDialogStore } from "@/hooks/use-dialog.hook"
+import { createFileRoute, Link } from "@tanstack/react-router"
 
 export const Route = createFileRoute("/_shared/aboutme")({
 	component: AboutMe,
@@ -64,12 +65,14 @@ function AboutMe() {
 						/>
 					</div>
 					<div className="text-8xl font-semibold mt-14 max-sm:text-6xl">
-						<h1 className="font-moz">Wanna know more</h1>
+						<h1 className="font-moz">{AboutMeMotto.part1}</h1>
 						<h1 className="h-24">
-							about{" "}
-							<span className="font-cycle bg-clip-text text-transparent bg-linear-to-r from-dark dark:from-white to-indigo-400 dark:to-slate-400">
-								me?
-							</span>
+							{AboutMeMotto.part2}{" "}
+							<div className='w-60 inline-block'>
+								<span className="font-cycle bg-clip-text text-transparent bg-linear-to-r from-dark dark:from-white to-indigo-400 dark:to-slate-400">
+									{AboutMeMotto.part3}
+								</span>
+							</div>
 						</h1>
 					</div>
 					<div className="text-4xl flex flex-col items-center mt-14 gap-2">
@@ -84,21 +87,22 @@ function AboutMe() {
 			<section className="flex flex-col gap-5 text-justify">
 				<SectionHeader>Summary</SectionHeader>
 				<p className="text-lg text-dark-200 font-medium tracking-normal">
-					Results-driven Middle Full Stack Web Developer with over 5 years of
-					experience architecting, developing, software engineering and
-					deploying highly scalable enterprise applications and web solutions.
+					Full Stack Software Engineer with 5+ years of experience delivering
+					end-to-end web products across e-commerce, corporate catalogs,
+					AI-powered platforms, and distributed enterprise healthcare systems.
 				</p>
 				<p className="text-lg text-dark-200 font-medium tracking-normal">
-					Proficient in the .NET ecosystem, Node.js (NestJS), and modern
-					frontend frameworks including React and Next.js. Demonstrated success
-					in leading engineering teams, delivering high-traffic e-commerce
-					platforms, and orchestrating fault-tolerant microservices.
+					Proficient in the .NET ecosystem (C#, ASP.NET Core), TypeScript and
+					Node.js (NestJS, ElysiaJS), and modern frontend frameworks including
+					React, Next.js, and Vite. Experienced in architecting fault-tolerant
+					microservices on Azure Service Fabric, optimizing high-load databases,
+					and building AI-native SaaS applications with LangChain and RAG.
 				</p>
 				<p className="text-lg text-dark-200 font-medium tracking-normal">
-					Adept at creating seamless, minimalist user experiences with a focus
-					on clean, maintainable code and agile methodologies. Seeking a remote
-					position to leverage deep full-stack expertise to drive innovative
-					engineering solutions.
+					Focused on clean architecture, fault-tolerant solutions, database
+					performance, and reliable production delivery from end-to-end product
+					releases and centralized observability to polished, responsive user
+					experiences.
 				</p>
 				<br />
 				<div className="rounded-[48px] bg-dark/5 dark:bg-dark-300 relative grid grid-cols-3 py-10 px-20 gap-10 border-x border-b border-x-dark/10 dark:border-x-white/10 border-b-dark/10 dark:border-b-white/10 shadow-2xl shadow-dark/10 dark:shadow-white/5 max-sm:grid-cols-1 max-xl:grid-cols-2 max-lg:px-8">
@@ -106,7 +110,7 @@ function AboutMe() {
 					<div className="col-span-2 max-xl:col-span-1">
 						<h1 className="font-semibold text-4xl">Resume</h1>
 						<p className="text-dark-200 text-xl mt-2 max-lg:text-start">
-							Review my CV or download to check later.
+							Review CV (Google Drive).
 						</p>
 					</div>
 					<div className="flex items-center justify-end gap-0.5 text-white">
@@ -135,8 +139,9 @@ function AboutMe() {
 						<SkillBlock key={i.title} {...i} />
 					))}
 					<p className="text-lg text-dark-200 font-medium tracking-normal col-span-full">
-						* Most showcases were made with Nodejs. Current stack - Next.js,
-						Vite, Nest.js.
+						* Most showcased web projects were built with TypeScript & Node.js
+						(Next.js, Vite, NestJS, ElysiaJS), alongside enterprise production
+						work in .NET & ASP.NET Core.
 					</p>
 				</div>
 			</section>
@@ -156,7 +161,15 @@ function AboutMe() {
 			</section>
 			<hr className="border-white/30" />
 			<section className="flex flex-col gap-18">
-				<SectionHeader>Dyplomas</SectionHeader>
+				<SectionHeader>Languages</SectionHeader>
+				<div className="grid grid-cols-2 gap-x-20 gap-y-10 max-lg:grid-cols-1">
+					<SkillBlock title="English" skills="Upper-Intermediate (B2)" />
+					<SkillBlock title="Ukrainian" skills="Native" />
+				</div>
+			</section>
+			<hr className="border-white/30" />
+			<section className="flex flex-col gap-18">
+				<SectionHeader>Diplomas</SectionHeader>
 				<div className="grid grid-cols-2 gap-10 *:gap-10 max-lg:flex max-lg:flex-col">
 					<div className="flex flex-col items-end max-lg:items-center">
 						<Card

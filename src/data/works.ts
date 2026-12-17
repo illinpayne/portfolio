@@ -1,13 +1,24 @@
-import Carfin from "@/assets/works/carfin.webp";
-import Clean from "@/assets/works/clean.webp";
-import DigitalSol from "@/assets/works/dig.webp";
-import Doloni from "@/assets/works/doloni.webp";
-import Eternal from "@/assets/works/eternal.webp";
-import Jrai from "@/assets/works/jrai.webp";
-import Kalyna from "@/assets/works/kalyna.webp";
-import type { WorkProps } from "@/components/reusable/work-card";
+import Carfin from "@/assets/works/carfin.webp"
+import Clean from "@/assets/works/clean.webp"
+import DigitalSol from "@/assets/works/dig.webp"
+import Doloni from "@/assets/works/doloni.webp"
+import Eternal from "@/assets/works/eternal.webp"
+import Jrai from "@/assets/works/jrai.webp"
+import Kalyna from "@/assets/works/kalyna.webp"
+import Mlbb from "@/assets/works/mlbb.webp"
+import type { WorkProps } from "@/components/reusable/work-card"
 
 export const works: WorkProps[] = [
+	{
+		title: "Mobile Legends: Bang Bang Editor",
+		client: "QHGame",
+		description: "AI powered SaaS platform that helps players create stat & skin collages to sell.",
+		image: Mlbb,
+		href: "https://qhgamesedits.com",
+		imageAlt: "mlbb",
+		accentColor: "#dbf1f0",
+		isAi: true,
+	},
 	{
 		title: "Job Research AI",
 		client: "AI Service",
@@ -15,7 +26,7 @@ export const works: WorkProps[] = [
 		image: Jrai,
 		href: "/",
 		imageAlt: "jrai",
-		accentColor: "#1969DC",
+		accentColor: "#dbf1f0",
 		isAi: true,
 	},
 	{
@@ -24,7 +35,7 @@ export const works: WorkProps[] = [
 		description:
 			"Proficient developers that make a real product. I'm one of them :)",
 		image: DigitalSol,
-		href: "/",
+		href: "https://www.digital-solutions.com.ua/",
 		imageAlt: "dig",
 		accentColor: "#DB7B5D",
 	},
