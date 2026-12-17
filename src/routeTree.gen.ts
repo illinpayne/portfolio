@@ -11,8 +11,8 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SharedRouteImport } from './routes/_shared'
 import { Route as SharedIndexRouteImport } from './routes/_shared.index'
-import { Route as SharedAboutmeRouteImport } from './routes/_shared.aboutme'
 import { Route as SharedSplatRouteImport } from './routes/_shared.$'
+import { Route as SharedAboutmeRouteImport } from './routes/_shared.aboutme'
 
 const SharedRoute = SharedRouteImport.update({
   id: '/_shared',
@@ -23,14 +23,14 @@ const SharedIndexRoute = SharedIndexRouteImport.update({
   path: '/',
   getParentRoute: () => SharedRoute,
 } as any)
-const SharedAboutmeRoute = SharedAboutmeRouteImport.update({
-  id: '/aboutme',
-  path: '/aboutme',
-  getParentRoute: () => SharedRoute,
-} as any)
 const SharedSplatRoute = SharedSplatRouteImport.update({
   id: '/$',
   path: '/$',
+  getParentRoute: () => SharedRoute,
+} as any)
+const SharedAboutmeRoute = SharedAboutmeRouteImport.update({
+  id: '/aboutme',
+  path: '/aboutme',
   getParentRoute: () => SharedRoute,
 } as any)
 
@@ -79,18 +79,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SharedIndexRouteImport
       parentRoute: typeof SharedRoute
     }
-    '/_shared/aboutme': {
-      id: '/_shared/aboutme'
-      path: '/aboutme'
-      fullPath: '/aboutme'
-      preLoaderRoute: typeof SharedAboutmeRouteImport
-      parentRoute: typeof SharedRoute
-    }
     '/_shared/$': {
       id: '/_shared/$'
       path: '/$'
       fullPath: '/$'
       preLoaderRoute: typeof SharedSplatRouteImport
+      parentRoute: typeof SharedRoute
+    }
+    '/_shared/aboutme': {
+      id: '/_shared/aboutme'
+      path: '/aboutme'
+      fullPath: '/aboutme'
+      preLoaderRoute: typeof SharedAboutmeRouteImport
       parentRoute: typeof SharedRoute
     }
   }
